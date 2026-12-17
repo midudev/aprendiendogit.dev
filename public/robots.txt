@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_server-islands/
+
+Sitemap: https://aprendiendogit.com/sitemap.xml
